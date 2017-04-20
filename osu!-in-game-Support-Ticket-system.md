@@ -12,7 +12,7 @@ This lets you to make questions or bug report without registering a GitHub accou
 
 6. Type your issue name or title by ```!support IssueName <issueName>``` and replace ```<issueName>``` with your issue name or title
 
-7. Type your description by ``` ```!support Desc <description>``` and replace ```<description>``` with your description
+7. Type your description by ```!support Desc <description>``` and replace ```<description>``` with your description
 
 8. That's it! You have created a support ticket. You have to wait it to be processed by mob41.
 
