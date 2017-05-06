@@ -1,3 +1,5 @@
+>:warning: Currently disabled.
+
 This lets you to make questions or bug report without registering a GitHub account (but <b>this method is NOT RECOMMENDED</b>)
 
 1. Start up osu!
